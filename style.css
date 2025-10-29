@@ -1,0 +1,180 @@
+.dekstop {
+  background-color: #ffffff;
+  overflow: hidden;
+  width: 100%;
+  min-width: 1920px;
+  min-height: 2904px;
+  position: relative;
+}
+
+.dekstop .teknik-informatika {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1920px;
+  height: 629px;
+  aspect-ratio: 3.08;
+  object-fit: cover;
+}
+
+.dekstop .rectangle {
+  position: absolute;
+  top: 2108px;
+  right: 0;
+  width: 1955px;
+  height: 796px;
+  background-color: #696766;
+}
+
+.dekstop .text-wrapper {
+  position: absolute;
+  top: 2226px;
+  left: 135px;
+  width: 660px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 64px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.dekstop .jl-raya-cipacing-no {
+  position: absolute;
+  top: 2371px;
+  left: 135px;
+  width: 639px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.dekstop .div {
+  position: absolute;
+  top: 2225px;
+  left: 1098px;
+  width: 533px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 64px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.dekstop .informasi-fakultas {
+  position: absolute;
+  top: 2371px;
+  left: 1098px;
+  width: 573px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.dekstop .p {
+  position: absolute;
+  top: 2842px;
+  left: 702px;
+  width: 553px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.dekstop .line {
+  position: absolute;
+  top: 2804px;
+  left: 0;
+  width: 1920px;
+  height: 5px;
+  object-fit: cover;
+}
+
+.dekstop .rectangle-2 {
+  position: absolute;
+  top: 982px;
+  left: 200px;
+  width: 696px;
+  height: 388px;
+  background-color: #0d508b;
+}
+
+.dekstop .rectangle-3 {
+  position: absolute;
+  top: 1452px;
+  left: 612px;
+  width: 696px;
+  height: 388px;
+  background-color: #0d508b;
+}
+
+.dekstop .rectangle-4 {
+  position: absolute;
+  top: 982px;
+  left: 1037px;
+  width: 696px;
+  height: 388px;
+  background-color: #0d508b;
+}
+
+.dekstop .text-wrapper-2 {
+  position: absolute;
+  top: 803px;
+  left: 588px;
+  width: 862px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 64px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.dekstop .gelombang {
+  position: absolute;
+  top: 1043px;
+  left: 268px;
+  width: 549px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.dekstop .gelombang-2 {
+  position: absolute;
+  top: 1048px;
+  left: 1109px;
+  width: 562px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.dekstop .gelombang-3 {
+  position: absolute;
+  top: 1490px;
+  left: 673px;
+  width: 573px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
